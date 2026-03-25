@@ -72,7 +72,7 @@ uvicorn api:app --reload
 
 ---
 
-## 📊 What It Demonstrates
+## 📊 Demonstration
 
 - **Retry logic + rate limiting** — handles 429s and timeouts gracefully
 - **Schema validation** — catches missing columns and high null rates before load
@@ -81,8 +81,4 @@ uvicorn api:app --reload
 - **PostgreSQL loader** — production-style `to_sql` with replace strategy
 - **Multi-source join** — countries dim enriches weather + stock data downstream
 
----
 
-## 📄 License
-
-MIT
